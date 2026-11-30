@@ -9,7 +9,7 @@ An interactive birthday wish web app designed to look like an incoming phone cal
 - **Blow Candles & Secret Note:** Interactive candle-blow action that updates the wish state and reveals a bonus note.
 
 ## Live Demo
-`https://syedzayarizvi.github.io/Birthday-call/`
+https://syedzayarizvi.github.io/Birthday-call/
 
 ## Built With
 - HTML5
