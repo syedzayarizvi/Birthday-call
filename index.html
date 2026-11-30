@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incoming Call...</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="phone-screen" id="phoneScreen">
+
+    <!-- Start Overlay -->
+    <div class="start-overlay" id="startOverlay">
+      <p class="overlay-text">Someone’s calling with a little surprise for you...</p>
+      <button class="start-btn" onclick="startRinging()">Open Surprise 🎁</button>
+    </div>
+
+    <!-- Incoming Call View -->
+    <div id="callView" class="call-view">
+      <div class="caller-info">
+        <div class="call-status" id="callStatus">Incoming Voice Call...</div>
+        <div class="avatar">🎁</div>
+        <div class="caller-name" id="callerName">Best Friend ❤️</div>
+        <div class="caller-number">+91 98765 43210</div>
+      </div>
+
+      <div class="call-actions">
+        <div>
+          <button class="action-btn decline" onclick="declineCall()">📵</button>
+          <div class="btn-label">Decline</div>
+        </div>
+        <div>
+          <button class="action-btn accept" onclick="acceptCall()">📞</button>
+          <div class="btn-label">Accept</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Birthday Wish View -->
+    <div class="wish-screen" id="wishScreen">
+      <div class="cake" id="cakeEmoji">🎂</div>
+      <div class="wish-title" id="wishTitle">Happy Birthday! 🎉</div>
+      <p class="wish-message" id="wishText">
+        Happy Birthday! Wishing you a day filled with laughter, good vibes, and everything that makes you smile. Here’s to another year of big wins and unforgettable memories! 🥳✨
+      </p>
+
+      <div class="wish-buttons">
+        <button class="blow-btn" id="blowBtn" onclick="blowCandles()">Blow Candles 🕯️</button>
+        <button class="end-call-btn" onclick="location.reload()">End Call</button>
+      </div>
+       <div class="secret-card" id="secretCard">
+        <div class="secret-label">🎉 Secret Note</div>
+        <p class="secret-text">
+          Here’s to big laughs, smooth days, and everything coming together for you. Your birthday treat is officially on me next time we meet! 🎂🥤
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Optional MP3 audio -->
+  <audio id="birthdayAudio" src="birthday-song.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
